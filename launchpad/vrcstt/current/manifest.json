@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "vrcstt",
+      "name": "VRC STT",
+      "category": "VTuber",
+      "processNames": [
+        "VRCSTT.exe"
+      ],
+      "downloadUrl": "https://vrcstt.com/autoupdater/VRCSTT.exe",
+      "homepageUrl": "https://vrcstt.com/download/",
+      "version": "2.1.8.1",
+      "source": "https://vrcstt.com/download/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

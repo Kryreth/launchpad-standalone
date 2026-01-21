@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "steam",
+      "name": "Steam",
+      "category": "Launchers",
+      "processNames": [
+        "steam.exe"
+      ],
+      "downloadUrl": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+      "homepageUrl": "https://store.steampowered.com/",
+      "source": "https://store.steampowered.com/",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles(x86)%\\Steam\\Steam.exe",
+        "%ProgramFiles%\\Steam\\Steam.exe",
+        "steam.exe"
+      ]
+    }
+  ]
+}

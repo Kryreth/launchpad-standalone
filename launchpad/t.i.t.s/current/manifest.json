@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "t.i.t.s",
+      "name": "Twitch Integrated Throwing System (T.I.T.S)",
+      "category": "Automation & Chat",
+      "homepageUrl": "https://itch.io/profile/remasuri3",
+      "version": "v1.2.1 Beta",
+      "source": "https://itch.io/profile/remasuri3",
+      "updated": "2025-12-31"
+    }
+  ]
+}

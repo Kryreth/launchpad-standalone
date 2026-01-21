@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "voicemod",
+      "name": "Voicemod",
+      "category": "Audio",
+      "processNames": [
+        "Voicemod.exe",
+        "VoicemodDesktop.exe"
+      ],
+      "homepageUrl": "https://www.voicemod.net/",
+      "version": "VoicemodInstaller_1.6.6",
+      "source": "https://www.voicemod.net/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "sammi",
+      "name": "SAMMI",
+      "category": "Automation & Chat",
+      "homepageUrl": "https://sammi.solutions/",
+      "version": "SAMMI.2025.4.0.x",
+      "source": "https://sammi.solutions/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

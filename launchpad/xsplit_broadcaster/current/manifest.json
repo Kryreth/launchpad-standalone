@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "xsplit_broadcaster",
+      "name": "XSplit Broadcaster",
+      "category": "Streaming",
+      "processNames": [
+        "XSplit.Core.exe",
+        "XSplit.Broadcaster.exe"
+      ],
+      "homepageUrl": "https://www.xsplit.com/broadcaster",
+      "version": "XSplit_Broadcaster_4.5.2512.0304-xsolla",
+      "source": "https://www.xsplit.com/broadcaster",
+      "updated": "2025-12-31"
+    }
+  ]
+}

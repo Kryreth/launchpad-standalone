@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "vb_audio_virtual_cable",
+      "name": "VB-Audio Virtual Cable",
+      "category": "Audio",
+      "downloadUrl": "https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack45.zip",
+      "homepageUrl": "https://vb-audio.com/Cable/",
+      "version": "VBCABLE_Driver_Pack45",
+      "source": "https://vb-audio.com/Cable/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

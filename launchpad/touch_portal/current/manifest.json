@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "touch_portal",
+      "name": "Touch Portal",
+      "category": "Automation & Chat",
+      "processNames": [
+        "TouchPortal.exe"
+      ],
+      "downloadUrl": "https://www.touch-portal.com/downloads/TouchPortal_Setup_release.exe",
+      "homepageUrl": "https://www.touch-portal.com/",
+      "version": "v4.4 Build 6",
+      "source": "https://www.touch-portal.com/",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\Touch Portal\\TouchPortal.exe",
+        "%ProgramFiles(x86)%\\Touch Portal\\TouchPortal.exe",
+        "TouchPortal.exe"
+      ]
+    }
+  ]
+}

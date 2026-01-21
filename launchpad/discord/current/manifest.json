@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "Automation & Chat",
+      "processNames": [
+        "Discord.exe"
+      ],
+      "homepageUrl": "https://discord.com/download",
+      "version": "stable 482285 (7fa90f1) Host 1.0.9219 x64 (73385) Build Override: N/A Windows 11 64-bit (10.0.26200)",
+      "source": "https://discord.com/download",
+      "updated": "2025-12-31"
+    }
+  ]
+}

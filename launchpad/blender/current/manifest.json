@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "Creation",
+      "processNames": [
+        "blender.exe"
+      ],
+      "downloadUrl": "https://www.blender.org/download/release/Blender5.0/blender-5.0.1-windows-x64.msi/",
+      "homepageUrl": "https://www.blender.org/download/",
+      "version": "v5.0.1",
+      "source": "https://www.blender.org/download/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

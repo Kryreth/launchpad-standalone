@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "unity",
+      "name": "Unity",
+      "category": "Creation",
+      "processNames": [
+        "Unity Hub.exe",
+        "UnityHub.exe"
+      ],
+      "homepageUrl": "https://unity.com/download",
+      "version": "6000.2.15f1",
+      "source": "https://unity.com/download",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\Unity Hub\\Unity Hub.exe",
+        "%ProgramFiles(x86)%\\Unity Hub\\Unity Hub.exe",
+        "%LocalAppData%\\Programs\\Unity Hub\\Unity Hub.exe",
+        "Unity Hub.exe",
+        "UnityHub.exe"
+      ]
+    }
+  ]
+}

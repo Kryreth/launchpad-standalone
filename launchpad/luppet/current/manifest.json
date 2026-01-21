@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "luppet",
+      "name": "Luppet",
+      "category": "VTuber",
+      "processNames": [
+        "Luppet.exe"
+      ],
+      "homepageUrl": "https://luppet.jp/en/",
+      "version": "1.0.9p",
+      "source": "https://luppet.jp/en/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

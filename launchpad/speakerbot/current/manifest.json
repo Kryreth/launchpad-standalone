@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "speakerbot",
+      "name": "Speaker.bot",
+      "category": "Automation & Chat",
+      "processNames": [
+        "Speaker.bot.exe",
+        "speaker.bot.exe"
+      ],
+      "homepageUrl": "https://streamer.bot/downloads",
+      "version": "0.1.5",
+      "source": "https://streamer.bot/downloads",
+      "updated": "2025-12-31"
+    }
+  ]
+}

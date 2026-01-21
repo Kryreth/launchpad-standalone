@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "epic_games_launcher",
+      "name": "Epic Games Launcher",
+      "category": "Launchers",
+      "processNames": [
+        "EpicGamesLauncher.exe"
+      ],
+      "downloadUrl": "https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi",
+      "homepageUrl": "https://store.epicgames.com/en-US/download",
+      "version": "EpicInstaller-19.0.0",
+      "source": "https://store.epicgames.com/en-US/download",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe",
+        "%ProgramFiles(x86)%\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe",
+        "EpicGamesLauncher.exe"
+      ]
+    }
+  ]
+}

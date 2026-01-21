@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "updatedAt": "2026-01-01",
+  "apps": [
+    {
+      "id": "adobe_photoshop",
+      "name": "Adobe Photoshop",
+      "category": "Editing",
+      "kind": "app",
+      "processNames": [
+        "Photoshop.exe"
+      ]
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "Audio",
+      "kind": "app",
+      "processNames": [
+        "audacity.exe"
+      ],
+      "downloadUrl": "https://muse-cdn.com/Audacity_Installer_via_MuseHub.exe"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "Creation",
+      "kind": "app",
+      "processNames": [
+        "blender.exe"
+      ]
+    },
+    {
+      "id": "crowd_control",
+      "name": "Crowd Control",
+      "category": "Streaming",
+      "kind": "app",
+      "processNames": [
+        "CrowdControl.exe"
+      ]
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "Automation & Chat",
+      "kind": "app",
+      "processNames": [
+        "Discord.exe"
+      ]
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "category": "Web Browsers",
+      "kind": "app",
+      "processNames": [
+        "msedge.exe"
+      ]
+    },
+    {
+      "id": "epic_games_launcher",
+      "name": "Epic Games Launcher",
+      "category": "Launchers",
+      "kind": "app",
+      "processNames": [
+        "EpicGamesLauncher.exe"
+      ]
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "category": "Web Browsers",
+      "kind": "app",
+      "processNames": [
+        "firefox.exe"
+      ]
+    },
+    {
+      "id": "google_chrome",
+      "name": "Google Chrome",
+      "category": "Web Browsers",
+      "kind": "app",
+      "processNames": [
+        "chrome.exe"
+      ]
+    },
+    {
+      "id": "luppet",
+      "name": "Luppet",
+      "category": "VTuber",
+      "kind": "app",
+      "processNames": [
+        "Luppet.exe"
+      ]
+    },
+    {
+      "id": "mix_it_up",
+      "name": "Mix It Up",
+      "category": "Automation & Chat",
+      "kind": "app",
+      "processNames": [
+        "MixItUp.exe",
+        "MixItUp.Client.exe"
+      ]
+    },
+    {
+      "id": "ndi_tools",
+      "name": "NDI Tools",
+      "category": "Streaming",
+      "kind": "app",
+      "processNames": [
+        "NDI Studio Monitor.exe",
+        "Application.Network.ScanConverter.exe"
+      ]
+    },
+    {
+      "id": "nvidia_broadcast",
+      "name": "NVIDIA Broadcast",
+      "category": "Audio",
+      "kind": "app",
+      "processNames": [
+        "NVIDIA Broadcast.exe"
+      ],
+      "downloadUrl": "https://international.download.nvidia.com/Windows/broadcast/2.0.2/NVIDIA_Broadcast_v2.0.2.31240911.exe"
+    },
+    {
+      "id": "obs_studio",
+      "name": "OBS Studio",
+      "category": "Streaming",
+      "kind": "app",
+      "processNames": [
+        "obs64.exe",
+        "obs.exe"
+      ]
+    },
+    {
+      "id": "opera",
+      "name": "Opera",
+      "category": "Web Browsers",
+      "kind": "app",
+      "processNames": [
+        "opera.exe"
+      ]
+    },
+    {
+      "id": "sammi",
+      "name": "SAMMI",
+      "category": "Automation & Chat",
+      "kind": "app",
+      "processNames": [
+        "SAMMI.exe"
+      ]
+    },
+    {
+      "id": "speakerbot",
+      "name": "Speaker.bot",
+      "category": "Automation & Chat",
+      "kind": "app",
+      "processNames": [
+        "Speaker.bot.exe",
+        "SpeakerBot.exe"
+      ]
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "category": "Launchers",
+      "kind": "app",
+      "processNames": [
+        "steam.exe"
+      ]
+    },
+    {
+      "id": "stream_avatars",
+      "name": "Stream Avatars",
+      "category": "Streaming",
+      "kind": "app",
+      "processNames": [
+        "StreamAvatars.exe"
+      ]
+    },
+    {
+      "id": "streamerbot",
+      "name": "Streamer.bot",
+      "category": "Automation & Chat",
+      "kind": "app",
+      "processNames": [
+        "Streamer.bot.exe",
+        "StreamerBot.exe"
+      ]
+    },
+    {
+      "id": "streamlabs",
+      "name": "Streamlabs (Web)",
+      "category": "Streaming",
+      "kind": "app"
+    },
+    {
+      "id": "t.i.t.s",
+      "name": "T.I.T.S",
+      "category": "Automation & Chat",
+      "kind": "app"
+    },
+    {
+      "id": "touch_portal",
+      "name": "Touch Portal",
+      "category": "Streaming",
+      "kind": "app",
+      "processNames": [
+        "TouchPortal.exe"
+      ]
+    },
+    {
+      "id": "unity",
+      "name": "Unity Hub",
+      "category": "Creation",
+      "kind": "app",
+      "processNames": [
+        "Unity Hub.exe"
+      ]
+    },
+    {
+      "id": "unreal_engine",
+      "name": "Unreal Engine",
+      "category": "Creation",
+      "kind": "app",
+      "processNames": [
+        "UnrealEditor.exe",
+        "EpicGamesLauncher.exe"
+      ]
+    },
+    {
+      "id": "vb_audio_virtual_cable",
+      "name": "VB-Audio Virtual Cable",
+      "category": "Audio",
+      "kind": "app"
+    },
+    {
+      "id": "vbridger",
+      "name": "VBridger",
+      "category": "VTuber",
+      "kind": "app",
+      "processNames": [
+        "VBridger.exe"
+      ]
+    },
+    {
+      "id": "voicemeeter_banana",
+      "name": "Voicemeeter Banana",
+      "category": "Audio",
+      "kind": "app",
+      "processNames": [
+        "voicemeeterbanana.exe"
+      ]
+    },
+    {
+      "id": "voicemod",
+      "name": "Voicemod",
+      "category": "Audio",
+      "kind": "app",
+      "processNames": [
+        "VoicemodDesktop.exe",
+        "Voicemod.exe"
+      ]
+    },
+    {
+      "id": "vrcstt",
+      "name": "VRCSTT",
+      "category": "VTuber",
+      "kind": "app",
+      "processNames": [
+        "VRCSTT.exe"
+      ]
+    },
+    {
+      "id": "vroid_studio",
+      "name": "VRoid Studio",
+      "category": "VTuber",
+      "kind": "app",
+      "processNames": [
+        "VRoid Studio.exe"
+      ]
+    },
+    {
+      "id": "vseeface",
+      "name": "VSeeFace",
+      "category": "VTuber",
+      "kind": "app",
+      "processNames": [
+        "VSeeFace.exe"
+      ]
+    },
+    {
+      "id": "vtube_studio",
+      "name": "VTube Studio",
+      "category": "VTuber",
+      "kind": "app",
+      "processNames": [
+        "VTube Studio.exe"
+      ]
+    },
+    {
+      "id": "xsplit_broadcaster",
+      "name": "XSplit Broadcaster",
+      "category": "Streaming",
+      "kind": "app",
+      "processNames": [
+        "XSplit.Core.exe",
+        "Broadcaster.exe"
+      ]
+    },
+    {
+      "id": "web_twitch",
+      "name": "Twitch",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Platforms",
+      "homepageUrl": "https://www.twitch.tv/",
+      "launchProtocolUrl": "https://www.twitch.tv/"
+    },
+    {
+      "id": "web_youtube",
+      "name": "YouTube",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Platforms",
+      "homepageUrl": "https://www.youtube.com/",
+      "launchProtocolUrl": "https://www.youtube.com/"
+    },
+    {
+      "id": "web_youtube_studio",
+      "name": "YouTube Studio",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Platforms",
+      "homepageUrl": "https://studio.youtube.com/",
+      "launchProtocolUrl": "https://studio.youtube.com/"
+    },
+    {
+      "id": "web_kick",
+      "name": "Kick",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Platforms",
+      "homepageUrl": "https://kick.com/",
+      "launchProtocolUrl": "https://kick.com/"
+    },
+    {
+      "id": "web_facebook_gaming",
+      "name": "Facebook Gaming",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Platforms",
+      "homepageUrl": "https://www.facebook.com/gaming/",
+      "launchProtocolUrl": "https://www.facebook.com/gaming/"
+    },
+    {
+      "id": "web_trovo",
+      "name": "Trovo",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Platforms",
+      "homepageUrl": "https://trovo.live/",
+      "launchProtocolUrl": "https://trovo.live/"
+    },
+    {
+      "id": "web_x_twitter",
+      "name": "X (Twitter)",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Social",
+      "homepageUrl": "https://x.com/",
+      "launchProtocolUrl": "https://x.com/"
+    },
+    {
+      "id": "web_tiktok",
+      "name": "TikTok",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Social",
+      "homepageUrl": "https://www.tiktok.com/",
+      "launchProtocolUrl": "https://www.tiktok.com/"
+    },
+    {
+      "id": "web_instagram",
+      "name": "Instagram",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Social",
+      "homepageUrl": "https://www.instagram.com/",
+      "launchProtocolUrl": "https://www.instagram.com/"
+    },
+    {
+      "id": "web_bluesky",
+      "name": "BlueSky",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Social",
+      "homepageUrl": "https://bsky.app/",
+      "launchProtocolUrl": "https://bsky.app/"
+    },
+    {
+      "id": "web_reddit",
+      "name": "Reddit",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Social",
+      "homepageUrl": "https://www.reddit.com/",
+      "launchProtocolUrl": "https://www.reddit.com/"
+    },
+    {
+      "id": "web_streamelements_dashboard",
+      "name": "StreamElements Dashboard",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Streaming Tools",
+      "homepageUrl": "https://streamelements.com/dashboard",
+      "launchProtocolUrl": "https://streamelements.com/dashboard"
+    },
+    {
+      "id": "web_streamlabs_dashboard",
+      "name": "Streamlabs Dashboard",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Streaming Tools",
+      "homepageUrl": "https://streamlabs.com/dashboard",
+      "launchProtocolUrl": "https://streamlabs.com/dashboard"
+    },
+    {
+      "id": "web_nightbot_dashboard",
+      "name": "Nightbot Dashboard",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Streaming Tools",
+      "homepageUrl": "https://nightbot.tv/login?return_to=%2Fdashboard",
+      "launchProtocolUrl": "https://nightbot.tv/login?return_to=%2Fdashboard"
+    },
+    {
+      "id": "web_wizebot",
+      "name": "WizeBot",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Streaming Tools",
+      "homepageUrl": "https://wizebot.tv/en/index",
+      "launchProtocolUrl": "https://wizebot.tv/en/index"
+    },
+    {
+      "id": "web_eklipse_studio",
+      "name": "Eklipse Studio",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Streaming Tools",
+      "homepageUrl": "https://studio.eklipse.gg/",
+      "launchProtocolUrl": "https://studio.eklipse.gg/"
+    },
+    {
+      "id": "web_speechify_studio",
+      "name": "Speechify Studio",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Creative",
+      "homepageUrl": "https://studio.speechify.com/sign-up?src=vo-demo&redirectTo=voice-cloning",
+      "launchProtocolUrl": "https://studio.speechify.com/sign-up?src=vo-demo&redirectTo=voice-cloning"
+    },
+    {
+      "id": "web_audio_extractor",
+      "name": "Audio Extractor",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Creative",
+      "homepageUrl": "https://audio-extractor.net/",
+      "launchProtocolUrl": "https://audio-extractor.net/"
+    },
+    {
+      "id": "web_canva",
+      "name": "Canva",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Creative",
+      "homepageUrl": "https://www.canva.com/",
+      "launchProtocolUrl": "https://www.canva.com/"
+    },
+    {
+      "id": "web_myinstants",
+      "name": "MyInstants",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Creative",
+      "homepageUrl": "https://www.myinstants.com/accounts/login/?next=/en/favorites/",
+      "launchProtocolUrl": "https://www.myinstants.com/accounts/login/?next=/en/favorites/"
+    },
+    {
+      "id": "web_bilibili_workshop",
+      "name": "Bilibili Workshop",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "VTuber & Assets",
+      "homepageUrl": "https://workshop.bilibili.com/homepage",
+      "launchProtocolUrl": "https://workshop.bilibili.com/homepage"
+    },
+    {
+      "id": "web_kudoboard",
+      "name": "KudoBoard",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Utilities",
+      "homepageUrl": "https://www.kudoboard.com/boards/jsfRhsCT",
+      "launchProtocolUrl": "https://www.kudoboard.com/boards/jsfRhsCT"
+    },
+    {
+      "id": "web_reactive_by_fugi",
+      "name": "Reactive by Fugi",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Streaming Tools",
+      "homepageUrl": "https://reactive.fugi.tech/",
+      "launchProtocolUrl": "https://reactive.fugi.tech/"
+    },
+    {
+      "id": "web_wheel_of_names",
+      "name": "Wheel of Names",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Utilities",
+      "homepageUrl": "https://wheelofnames.com/",
+      "launchProtocolUrl": "https://wheelofnames.com/"
+    },
+    {
+      "id": "web_booth_pm",
+      "name": "Booth.pm",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "VTuber & Assets",
+      "homepageUrl": "https://booth.pm/en",
+      "launchProtocolUrl": "https://booth.pm/en"
+    },
+    {
+      "id": "web_patreon",
+      "name": "Patreon",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Monetization",
+      "homepageUrl": "https://www.patreon.com/",
+      "launchProtocolUrl": "https://www.patreon.com/"
+    },
+    {
+      "id": "web_ko_fi",
+      "name": "Ko-fi",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Monetization",
+      "homepageUrl": "https://ko-fi.com/",
+      "launchProtocolUrl": "https://ko-fi.com/"
+    },
+    {
+      "id": "web_throne",
+      "name": "Throne",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Monetization",
+      "homepageUrl": "https://throne.com/",
+      "launchProtocolUrl": "https://throne.com/"
+    },
+    {
+      "id": "web_fourthwall",
+      "name": "Fourthwall",
+      "category": "Websites",
+      "kind": "website",
+      "websiteGroup": "Monetization",
+      "homepageUrl": "https://fourthwall.com/",
+      "launchProtocolUrl": "https://fourthwall.com/"
+    }
+  ]
+}

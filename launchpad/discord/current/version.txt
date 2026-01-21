@@ -1,0 +1,1 @@
+stable 482285 (7fa90f1) Host 1.0.9219 x64 (73385) Build Override: N/A Windows 11 64-bit (10.0.26200)

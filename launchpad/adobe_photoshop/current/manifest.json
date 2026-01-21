@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "adobe_photoshop",
+      "name": "Adobe Photoshop",
+      "category": "Editing",
+      "processNames": [
+        "Photoshop.exe"
+      ],
+      "homepageUrl": "https://www.adobe.com/products/photoshop/landpa.html?sdid=NC5FRF5H&mv=search&mv2=paidsearch&ef_id=Cj0KCQiAsNPKBhCqARIsACm01fSU7KL6vFoxiBS5eHRXetjheDG9cypnnxlIft_EpJWAnKreWjw0O1UaAogaEALw_wcB:G:s&s_kwcid=AL!3085!3!714745362176!e!!g!!adobe%20photoshop!1712238394!67643541820&mv=search&gad_source=1&gad_campaignid=1712238394&gbraid=0AAAAAD5r4AzLFyNJExYFeqTyYGq5MlYYf&gclid=Cj0KCQiAsNPKBhCqARIsACm01fSU7KL6vFoxiBS5eHRXetjheDG9cypnnxlIft_EpJWAnKreWjw0O1UaAogaEALw_wcB#mini-plans-web-cta-photoshop-card",
+      "source": "https://www.adobe.com/products/photoshop/landpa.html?sdid=NC5FRF5H&mv=search&mv2=paidsearch&ef_id=Cj0KCQiAsNPKBhCqARIsACm01fSU7KL6vFoxiBS5eHRXetjheDG9cypnnxlIft_EpJWAnKreWjw0O1UaAogaEALw_wcB:G:s&s_kwcid=AL!3085!3!714745362176!e!!g!!adobe%20photoshop!1712238394!67643541820&mv=search&gad_source=1&gad_campaignid=1712238394&gbraid=0AAAAAD5r4AzLFyNJExYFeqTyYGq5MlYYf&gclid=Cj0KCQiAsNPKBhCqARIsACm01fSU7KL6vFoxiBS5eHRXetjheDG9cypnnxlIft_EpJWAnKreWjw0O1UaAogaEALw_wcB#mini-plans-web-cta-photoshop-card",
+      "updated": "2025-12-31"
+    }
+  ]
+}

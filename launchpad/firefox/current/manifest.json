@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "category": "Web Browsers",
+      "processNames": [
+        "firefox.exe"
+      ],
+      "homepageUrl": "https://www.firefox.com/en-US/browsers/desktop/windows/",
+      "version": "Firefox 146.0.1",
+      "source": "https://www.firefox.com/en-US/browsers/desktop/windows/",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\Mozilla Firefox\\firefox.exe",
+        "%ProgramFiles(x86)%\\Mozilla Firefox\\firefox.exe",
+        "firefox.exe"
+      ]
+    }
+  ]
+}

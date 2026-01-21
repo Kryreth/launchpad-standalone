@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "LaunchPad Tab Scan",
+  "version": "1.0.0",
+  "description": "Reports open tab URLs to LaunchPad/StreamDachi so website widgets can show open/closed.",
+  "permissions": [
+    "tabs",
+    "<all_urls>",
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "alarms"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "launchpad-tab-scan@streamdachi.local"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+link.txt — Direct download URL for the app’s installer (or official download endpoint). This is the primary “what to download” pointer.
+
+Version.txt — The version string you last verified for that link (helps you keep track of what “current” was when you updated it).
+
+name.txt — The exact display name you want shown in LaunchPad (prevents folder-name vs UI-name mismatches).
+
+category.txt — The category/group label used to sort and display the app in compact sections (Streaming / VTuber / Audio / Video / Browsers / Launchers / Utilities / etc.).
+
+homepage.txt — The official landing/download page (fallback if the direct link changes or requires manual steps).
+
+source.txt — Where the download link originates (official site / vendor CDN / GitHub releases). Useful for auditing and trust.
+
+notes.txt — Short human notes/reminders (requires account, portable, comes via MuseHub, Windows-only, extra steps, etc.).
+
+updated.txt — The date you last verified/updated the link + version (MM-DD-YYYY), so you can see what’s stale later.
+
+Launchpad links.txt — Optional master flat list backup (name line, URL line, blank line separator) for quick reference or bulk copy/paste.
+
+manifest.json — Optional root index file listing all apps + metadata so LaunchPad can load fast without scanning folders every time.

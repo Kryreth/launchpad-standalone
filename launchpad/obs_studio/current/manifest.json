@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "obs_studio",
+      "name": "OBS Studio",
+      "category": "Streaming",
+      "processNames": [
+        "obs64.exe",
+        "obs32.exe"
+      ],
+      "downloadUrl": "https://cdn-fastly.obsproject.com/downloads/OBS-Studio-32.0.4-Windows-x64-Installer.exe",
+      "homepageUrl": "https://obsproject.com/download",
+      "version": "Version: 32.0.4",
+      "source": "https://obsproject.com/download",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\obs-studio\\bin\\64bit\\obs64.exe",
+        "%ProgramFiles(x86)%\\obs-studio\\bin\\32bit\\obs32.exe",
+        "obs64.exe",
+        "obs32.exe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>launchpad</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="card">
+      <div class="header">
+        <div>
+          <div class="title">launchpad</div>
+          <div class="subtitle">pick the apps you want, then grab the installers when you need them.</div>
+        </div>
+        <div class="right">
+          <div class="pill">standalone tester</div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input id="search" class="search" placeholder="search apps or categories..." />
+        <div class="toolbar_right">
+          <button id="select_visible" class="btn">select visible</button>
+          <button id="clear" class="btn">clear</button>
+        </div>
+      </div>
+
+      <div id="grid" class="grid"></div>
+
+      <div class="footer">
+        <div class="legend">
+          <span class="legend_item"><span class="box red"></span> <span id="count_red">0</span> dashboard</span>
+          <span class="legend_item"><span class="box blue"></span> <span id="count_blue">0</span> download</span>
+        </div>
+        <div class="actions">
+          <button id="dashboard_launch" class="btn btn_red">dashboard launch</button>
+          <button id="download_selected" class="btn btn_blue">download selected</button>
+        </div>
+      </div>
+
+      <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+        <div class="modal_card">
+          <div class="modal_header">
+            <div id="modal_title" class="modal_title">selected</div>
+            <button id="modal_close" class="btn">close</button>
+          </div>
+          <div id="modal_body" class="modal_body"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

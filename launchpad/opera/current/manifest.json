@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "opera",
+      "name": "Opera",
+      "category": "Web Browsers",
+      "processNames": [
+        "opera.exe"
+      ],
+      "homepageUrl": "https://www.opera.com/download",
+      "version": "125.0.5729.49",
+      "source": "https://www.opera.com/download",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%LocalAppData%\\Programs\\Opera\\opera.exe",
+        "%ProgramFiles%\\Opera\\launcher.exe",
+        "opera.exe"
+      ]
+    }
+  ]
+}

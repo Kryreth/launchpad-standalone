@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "ndi_tools",
+      "name": "NDI Tools",
+      "category": "Streaming",
+      "homepageUrl": "https://ndi.video/tools/",
+      "version": "Version 6.2.1",
+      "source": "https://ndi.video/tools/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

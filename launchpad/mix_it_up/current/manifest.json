@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "mix_it_up",
+      "name": "Mix It Up",
+      "category": "Automation & Chat",
+      "processNames": [
+        "MixItUp.exe",
+        "MixItUpApp.exe"
+      ],
+      "downloadUrl": "https://mixitupapp.com/download/MixItUp-Setup.exe",
+      "homepageUrl": "https://mixitupapp.com/",
+      "version": "Version: 1.5.0.0",
+      "source": "https://mixitupapp.com/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

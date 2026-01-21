@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "streamlabs",
+      "name": "Streamlabs",
+      "category": "Streaming",
+      "processNames": [
+        "Streamlabs Desktop.exe",
+        "Streamlabs OBS.exe"
+      ],
+      "homepageUrl": "https://streamlabs.com/?srsltid=AfmBOoqP3cDd8zu80eObpx7zT4sHo8q_oBa9kndAC0zUh4EFbL738X5v",
+      "version": "Streamlabs+Desktop+Setup+1.19.6-gmOR4PuXAI87UdR",
+      "source": "https://streamlabs.com/?srsltid=AfmBOoqP3cDd8zu80eObpx7zT4sHo8q_oBa9kndAC0zUh4EFbL738X5v",
+      "updated": "2025-12-31"
+    }
+  ]
+}

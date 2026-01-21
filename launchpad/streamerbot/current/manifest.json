@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "streamerbot",
+      "name": "Streamer.bot",
+      "category": "Automation & Chat",
+      "processNames": [
+        "Streamer.bot.exe",
+        "streamer.bot.exe"
+      ],
+      "homepageUrl": "https://streamer.bot/downloads",
+      "version": "1.0.1",
+      "source": "https://streamer.bot/downloads",
+      "updated": "2025-12-31"
+    }
+  ]
+}

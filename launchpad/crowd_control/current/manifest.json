@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "crowd_control",
+      "name": "Crowd Control",
+      "category": "Automation & Chat",
+      "processNames": [
+        "CrowdControl.exe",
+        "Crowd Control.exe"
+      ],
+      "homepageUrl": "https://crowdcontrol.live/",
+      "version": "Crowd Control 2.0 (CC 2.0)",
+      "source": "https://crowdcontrol.live/",
+      "updated": "2025-12-31"
+    }
+  ]
+}

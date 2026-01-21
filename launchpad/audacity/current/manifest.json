@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "Audio",
+      "processNames": [
+        "audacity.exe"
+      ],
+      "downloadUrl": "https://muse-cdn.com/Audacity_Installer_via_MuseHub.exe",
+      "homepageUrl": "https://www.audacityteam.org/download/",
+      "version": "3.7.7",
+      "source": "https://www.audacityteam.org/download/",
+      "updated": "2025-12-29"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "google_chrome",
+      "name": "Google Chrome",
+      "category": "Web Browsers",
+      "processNames": [
+        "chrome.exe"
+      ],
+      "homepageUrl": "https://www.google.com/chrome/",
+      "version": "143.0.7499.169/.170",
+      "source": "https://www.google.com/chrome/",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe",
+        "%ProgramFiles(x86)%\\Google\\Chrome\\Application\\chrome.exe",
+        "%LocalAppData%\\Google\\Chrome\\Application\\chrome.exe",
+        "chrome.exe"
+      ]
+    }
+  ]
+}

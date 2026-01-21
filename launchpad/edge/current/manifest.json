@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updatedAt": "2025-12-31",
+  "apps": [
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "category": "Web Browsers",
+      "processNames": [
+        "msedge.exe"
+      ],
+      "homepageUrl": "https://www.microsoft.com/en-us/edge/download?form=MA13FJ",
+      "version": "143.0.3650.96",
+      "source": "https://www.microsoft.com/en-us/edge/download?form=MA13FJ",
+      "updated": "2025-12-31",
+      "launchExeCandidates": [
+        "%ProgramFiles%\\Microsoft\\Edge\\Application\\msedge.exe",
+        "%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe",
+        "msedge.exe"
+      ]
+    }
+  ]
+}
